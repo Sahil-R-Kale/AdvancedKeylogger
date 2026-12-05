@@ -11,7 +11,7 @@ Encrypt all of these files, send them through email and delete original files fr
 
 **Disclaimer**
 
-This project has been built only for academic purposes. Strict consent is a must before using this code. It is the end user’s responsibility to obey all applicable local, state and federal laws. Developer assumes no liability and is not responsible for any misuse or damage caused by this software in general.
+This project has been built only for academic purposes. Strict consent is a must before using this code. It is the end user's responsibility to obey all applicable local, state and federal laws. Developer assumes no liability and is not responsible for any misuse or damage caused by this software in general.
 
 **Project Workflow**
 
