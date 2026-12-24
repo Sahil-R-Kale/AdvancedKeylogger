@@ -25,7 +25,7 @@ This project has been built only for academic purposes. Strict consent is a must
 3. Computer Information: platform, os  
 4. Network Information: socket 
 5. Clipboard: win32clipboard 
-6. Screenshots: multiprocessing, PIL 
+6. Screenshots: PIL
 7. Microphone: scipy.io.wavfile, sounddevice 
 8. Cryptography: cryptography.fernet 
 
